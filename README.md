@@ -16,12 +16,6 @@ npm run dev
 
 Vite affiche ensuite l’adresse locale à ouvrir dans le navigateur (généralement http://localhost:5173).
 
-## Générer la version de production
-
-```bash
-npm run build
-npm run preview
-```
 
 Le site compilé est créé dans le dossier `dist/`. Ce dossier peut être déployé sur un hébergement statique (Apache, Nginx, Netlify, Vercel, etc.).
 
@@ -30,7 +24,7 @@ Le site compilé est créé dans le dossier `dist/`. Ce dossier peut être dépl
 ```text
 teshnet-site/
 ├── public/
-│   └── teshnet-logo.png       # Logo extrait du papier à en-tête
+│   └── teshnet-logo.png       # Logo de l'entreprise
 ├── src/
 │   ├── components/
 │   │   ├── Header.jsx         # En-tête et menu responsive
@@ -44,11 +38,3 @@ teshnet-site/
 └── README.md
 ```
 
-## Modifier le contenu
-Les contenus répétitifs (services, expertises, formations, valeurs) sont dans `src/data.js`.
-Les textes de présentation et l'ordre des rubriques sont dans `src/App.jsx`.
-Les couleurs principales sont définies au début de `src/styles.css` dans `:root`.
-
-## Informations de contact
-Le numéro de téléphone et les références légales affichés proviennent du papier à en-tête fourni.
-Aucune adresse physique ni adresse e-mail n'étant indiquée dans les documents sources, elles n'ont pas été inventées.
